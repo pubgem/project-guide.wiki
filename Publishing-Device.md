@@ -1,4 +1,10 @@
-I am also thinking that the metaphor for pubgem looks like:
+Consider this system in terms of UNIX file metaphors.  A publisher is like the inverse form of a printer.  In the same way that postscript may be piped to a printer:
+
+    cat ~/test.ps > /dev/lp
+
+we could imagine a printer spooler device that produced postscript rather than consumed it.
+
+The file metaphor for pubgem looks like:
 
     cat < /dev/publisher/[imprint] >> /var/www/pubgem/bib/[imprint].bib
 
