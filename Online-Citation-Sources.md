@@ -1,0 +1,117 @@
+- ACL Anthology
+- AIP Scitation
+- AIS Electronic Library
+- Amazon
+- American Chem. Soc. Publications
+- American Geophysical Union
+- American Meteorological Society Journals
+- American Physical Society
+- American Physical Society
+- AMS Journals
+- Annual Reviews
+- Anthrosource
+- arXiv.org e-Print archive
+- Association for Computing Machinery (ACM) portal
+- Association for the Advancement of Artificial Intelligence Digital Library
+- BioMed Central
+- BiomedExperts
+- BioOne
+- Blackwell Synergy
+- BMJ
+- Cambridge University Press
+- Cases Network
+- Cell
+- Chicago Journals
+- CiNii
+- CiteSeer
+- CiteSeerX Beta
+- crossref-doi
+- Cryptology ePrint Archive
+- datadryad
+- Daum
+- DBLP
+- de Gruyter
+- EBI CiteXplore
+- EdITLib Digitial Library
+- Education Resources Information Center
+- EGU Journals
+- eLife
+- Elsevier
+- F1000
+- figshare
+- First Monday
+- frontiers
+- Game Studies
+- HighWire
+- IEEE Digital Library
+- IEEE Explore
+- Informa Healthcare
+- informaworld
+- Ingenta
+- IngentaConnect
+- International Journal of Communication
+- International Journal of Digital Curation
+- IoP Electronic Journals
+- IOS Press
+- IUCr
+- IWA Publishing Online
+- Japan Society of Applied Physics
+- JASA
+- Journal of Machine Learning Research
+- Journal of the American Veterinary Medical Association
+- Journal of Usability Studies
+- Journal of Visualized Experiment
+- JSTAGE
+- JStatSoft
+- JSTOR
+- LibraryThing
+- Mary Ann Liebert
+- MathSciNet
+- mdpi
+- MetaPress
+- MIT Press Journals
+- Morgan and Claypool
+- NASA Astrophysics Data System
+- National Bureau of Economic Research
+- Nature
+- Nature Precedings
+- New England Journal of Medicine
+- New SpringerLink
+- novo|seek
+- NRC Research Press
+- Open Repository
+- Optical Society of America
+- peerj
+- peerjpreprints
+- PenSoft
+- Pion
+- plos
+- PLoS Biology
+- Primary Care Respiratory Journal
+- Project MUSE
+- PsyCONTENT
+- PubMed
+- PubMed Central
+- Queen's University OJS
+- Requests for Comments and Internet-Drafts
+- Royal Society
+- Royal Society of Chemistry
+- Science
+- ScienceDirect
+- scientificdata
+- Social Science Research Network
+- Society of Exploration Geophysicists
+- SPIE Digitial Library
+- Springer Protocols
+- SpringerLink
+- St Andrews Library Journals
+- Taylor and Francis
+- The Journal of Clinical Investigation
+- UK PubMed Central
+- University of Texas at Austin AI Lab Website
+- Usenix
+- Wiley InterScience
+- World Scientific
+- WorldCat
+- WormBase
+- zenodo
