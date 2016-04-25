@@ -4,7 +4,9 @@ Consider this system in terms of UNIX file metaphors.  A publisher is like the i
 
 we could imagine a printer spooler device that produced postscript rather than consumed it.
 
-The file metaphor for pubgem looks like:
+## file metaphor
+
+Let's assume that the publisher device generated a feed of BibTeX.  The file metaphor would look like:
 
     cat < /dev/publisher/[imprint] >> /var/www/pubgem/bib/[imprint].bib
 
@@ -15,6 +17,8 @@ For example:
 In the case of spaces, we'll use a hyphen:
 
     cat < /dev/publisher/addison-wesley >> /var/www/pubgem/bib/addison-wesley.bib
+
+## RSS instead of a UNIX file
 
 More realistically, it will look like this:
 
