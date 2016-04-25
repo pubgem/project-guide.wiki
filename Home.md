@@ -5,6 +5,7 @@ Welcome to the pubgem project wiki!  This wiki contains development notes - it i
 - [[Citation Managers]]
 - [[Citation Search]]
 - [[File Formats]]
+- [[Publishers]]
 
 ## Concepts
 
