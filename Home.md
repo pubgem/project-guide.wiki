@@ -1,4 +1,6 @@
-Welcome to the pubgem project wiki!  This wiki contains development notes - it is not for end users.  If you want information about using pubgem, please see LINK.
+This wiki contains pubgem development notes.  If you want information about using pubgem, please see LINK.
+
+The main pubgem project page is here: http://project.pubgem.com/
 
 ## Background
 
