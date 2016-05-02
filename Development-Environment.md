@@ -6,7 +6,7 @@ In the future, there may be specialized environments, but at present there is on
 
 ## installing your own development environment
 
-    git clone 
+    git clone https://github.com/pubgem/env-omnibus
     cd env-omnibus
     vagrant up
 
