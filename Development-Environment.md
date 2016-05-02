@@ -14,9 +14,3 @@ In my experience with VirtualBox on OS X, this hangs after python3 installs.  Th
 
     vagrant halt
     vagrant up --provision
-
-## characteristics of the environment
-
-- Ubuntu 16.04
-- Python 3.5
-- Postgres 9.5.2
